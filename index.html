@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+
+        <h2>TaskFlow</h2>
+
+        <button id="openModal">
+            + Add New Task
+        </button>
+
+    </header>
+
+
+    <!-- Board -->
+
+    <main class="board">
+
+        <!-- Todo -->
+
+        <section class="column">
+
+            <div class="column-header">
+
+                <h3>To Do</h3>
+
+                <span class="count">0</span>
+
+            </div>
+
+            <div class="task-container" id="todo">
+                <!-- JS -->
+
+        </section>
+
+
+        <!-- Progress -->
+
+        <section class="column">
+
+            <div class="column-header">
+
+                <h3>In Progress</h3>
+
+                <span class="count">0</span>
+
+            </div>
+
+            <div class="task-container"
+                id="progress">
+
+            </div>
+
+        </section>
+
+
+        <!-- Done -->
+
+        <section class="column">
+
+            <div class="column-header">
+
+                <h3>Done</h3>
+
+                <span class="count">0</span>
+
+            </div>
+
+            <div class="task-container"
+                id="done">
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Modal -->
+
+    <div class="overlay">
+
+        <div class="modal">
+
+            <h2>Add You'r Today Task</h2>
+
+            <input
+                type="text" id="task-title"
+                placeholder="Task Title">
+
+            <textarea id="task-description"
+                placeholder="Task Description"></textarea>
+
+            <button id="addnewtask">Add Task</button>
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
